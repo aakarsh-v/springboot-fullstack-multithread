@@ -1,0 +1,301 @@
+.app header {
+  margin-bottom: 1.5rem;
+}
+
+.app h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.75rem;
+}
+
+.subtitle {
+  margin: 0;
+  color: #4a5568;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.balance-amount {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 1rem;
+  color: #2d3748;
+}
+
+.button-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #3182ce;
+  color: #fff;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #2b6cb0;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: #e2e8f0;
+  color: #2d3748;
+}
+
+button.secondary:hover:not(:disabled) {
+  background: #cbd5e0;
+}
+
+button.primary {
+  background: #38a169;
+}
+
+button.primary:hover:not(:disabled) {
+  background: #2f855a;
+}
+
+.muted {
+  color: #718096;
+  font-size: 0.9rem;
+  margin: 0 0 0.75rem;
+}
+
+.error-banner {
+  background: #fed7d7;
+  color: #9b2c2c;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.withdraw-form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.withdraw-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.withdraw-form input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.message-cell {
+  max-width: 280px;
+  word-break: break-word;
+}
+
+.mono {
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge.success {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.badge.failed {
+  background: #fed7d7;
+  color: #9b2c2c;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.auth-page {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.auth-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.auth-card input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+}
+
+.auth-switch {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.small {
+  font-size: 0.8rem;
+}
+
+button.danger {
+  background: #e53e3e;
+}
+
+button.danger:hover:not(:disabled) {
+  background: #c53030;
+}
+
+.explainer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.explainer-grid h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.95rem;
+}
+
+.explainer-grid p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #4a5568;
+}
+
+.timeline-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.timeline-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 60px;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.timeline-label {
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.timeline-track {
+  position: relative;
+  height: 24px;
+  background: #edf2f7;
+  border-radius: 4px;
+}
+
+.timeline-bar {
+  position: absolute;
+  top: 4px;
+  height: 16px;
+  border-radius: 3px;
+  min-width: 4px;
+}
+
+.timeline-bar.success {
+  background: #48bb78;
+}
+
+.timeline-bar.failed {
+  background: #fc8181;
+}
+
+.timeline-meta {
+  font-size: 0.75rem;
+  text-align: right;
+}
+
+.demo-status {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: #2b6cb0;
+}
+
+.demo-summary {
+  margin: 0.25rem 0 0;
+  font-weight: 600;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.inline-input {
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 4px;
+  width: 100%;
+  max-width: 140px;
+}
